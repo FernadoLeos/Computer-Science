@@ -1,2 +1,3 @@
 # Computer-Science
-Numbrer 1
+
+This repositorie is just practice excersice for my improvement, so don´t judge me.
