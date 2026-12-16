@@ -11,10 +11,12 @@ int main()
   std::cout <<"Your name is " << name<<"."<< std::endl; 
  */
   cout <<"Do you want to play a game (y/n)?: ";
-  string response; 
-  cin >> response;
+  char response = getchar();
   cout <<"You entered: "<< response << endl;
-  if(response == "y"){
+  
+ 
+  if(tolower(response) == 'y')
+  {
     cout <<"Let's play a game, then...\n";
   }
 
