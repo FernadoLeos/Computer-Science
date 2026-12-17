@@ -18,7 +18,7 @@ bool playGame(int guesses)
   }
   int guessCount = 0;
   cout <<"You get "<< guesses <<" guesses.\n";
-  while(guessCount < guesses)
+  for(int guessesLeft = guesses ; guessesLeft > 0 ; guessesLeft--)
   {
     cout << "Guess a number: ";
     int guess;
@@ -33,8 +33,7 @@ bool playGame(int guesses)
     {
       cout <<"Your guess is too high.\n";
     }
-    guessCount++;
-    cout << "You've guessed " << guessCount << " times.\n";
+    cout << "You have " << guessesLeft - 1<< " guesses left.\n";
   }
   return false;
   
