@@ -1,36 +1,12 @@
 #include <iostream>
 #include <string>
+#include "game.h"
+
 using namespace std;
 
-bool playGame(int guesses)
-{
-  cout <<"Playing the game...\n";
-  int correct = 42;
-  int guessCount = 0;
-  cout <<"You get "<< guesses <<" guesses.\n";
-  while(guessCount < guesses)
-  {
-    cout << "Guess a number: ";
-    int guess;
-    cin >> guess;
-    if(guess == correct)
-    {
-      return true;
-    }
-    guessCount++;
-    cout << "You've guessed " << guessCount << " times.\n";
-  }
-  return false;
-  
-}
+
 int main()
 {
-  /*
-  std::cout << "What is your name?\n";
-  std::string name;
-  std::cin >> name;
-  std::cout <<"Your name is " << name<<"."<< std::endl; 
- */
   cout <<"Do you want to play a game (y/n)?: ";
   char response = getchar();
   char responseFiltered = tolower(response);
