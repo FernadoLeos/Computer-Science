@@ -1,10 +1,13 @@
 #include <iostream>
 #include <string>
+#include <vector>
 #include <array>
 
 
 int main(){
-  std::array<std::string,3> foods = {"Pizza", "Burger", "Pasta"};
+  std::vector<std::string> foods; 
+  foods = {"Pizza", "Burger", "Pasta"};
+  foods.push_back("Tortilla");
   /*
   for (int i = 0; i< foods.size(); i++)
   {
