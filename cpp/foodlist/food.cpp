@@ -3,19 +3,19 @@
 #include <vector>
 #include <array>
 
-void printArray(std::string items[], int size){
+void printCollection(std::string items[], int size){
   for(int i = 0; i <size; i++){
     std:: cout << (i + 1) <<"." << items[i] << std::endl ;
   }
 }
 
-void printSTDArray(std:: array<std::string,5> items){
+void printCollection(std:: array<std::string,5> items){
   for(int i = 0; i <items.size(); i++){
     std::cout <<items[i]<<std:: endl;
   }
 }
 
-void printVector (std::vector<std::string> items){
+void printCollection(std::vector<std::string> items){
   for(int i = 0; i <items.size(); i++){
     std::cout <<items[i]<<std:: endl;
 }
@@ -23,13 +23,13 @@ void printVector (std::vector<std::string> items){
 int main(){
   //
   std:: string foods1[5] = {"tacos","pizza","pozole","tamales","burger"};
-  printArray(foods1,sizeof(foods1)/sizeof(foods1[0]));
+  printCollection(foods1,sizeof(foods1)/sizeof(foods1[0]));
   //
   std:: array<std:: string, 5> foods2 = {"tacos","pizza","pozole","tamales","burger"};
-  printSTDArray(foods2);
+  printCollection(foods2);
   //
   std::vector<std::string> foods3 = {"tacos","pizza","pozole","tamales","burger"};
-  printVector(foods3);
+  printCollection(foods3);
 
   std::vector<std::string> foods; 
   foods = {"Pizza", "Burger", "Pasta"};
