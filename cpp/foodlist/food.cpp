@@ -10,15 +10,11 @@ void printCollection(std::string items[], int size){
 }
 
 void printCollection(std:: array<std::string,5> items){
-  for(int i = 0; i <items.size(); i++){
-    std::cout <<items[i]<<std:: endl;
-  }
+  printCollection(items.data(), items.size());
 }
 
 void printCollection(std::vector<std::string> items){
-  for(int i = 0; i <items.size(); i++){
-    std::cout <<items[i]<<std:: endl;
-}
+  printCollection(items.data(), items.size());
 }
 int main(){
   //
@@ -29,12 +25,13 @@ int main(){
   printCollection(foods2);
   //
   std::vector<std::string> foods3 = {"tacos","pizza","pozole","tamales","burger"};
+  foods3.push_back("aguas");
   printCollection(foods3);
 
   std::vector<std::string> foods; 
   foods = {"Pizza", "Burger", "Pasta"};
   foods.push_back("Tortilla");
-
+  printCollection(foods);
 
   /*
   for (int i = 0; i< foods.size(); i++)
