@@ -25,6 +25,13 @@ class Clothes {
     void print(){
       std:: cout<< name << " "<< price <<std::endl;
     }
+    Clothes(std::string name , double price){
+      this-> name = name;
+      this-> price = price;
+    }
+    Clothes(){
+
+    }
 };
 void printClothes(std:: deque<Clothes> clothes){
   for(Clothes clothe: clothes){
@@ -33,7 +40,19 @@ void printClothes(std:: deque<Clothes> clothes){
 }
 
 int main(){
-   /*
+
+  std:: deque<Clothes> savedClothes;
+  std::ifstream file("clothes.txt");
+  std::string name;
+  double price;
+  while(file >> name >> price){
+    savedClothes.push_back(Clothes(name,price));
+  }
+  printClothes(savedClothes);
+
+  return 0;
+}  
+ /*
   std:: deque<Clothes> clothes;
 
   Clothes clothe1;
@@ -54,13 +73,3 @@ int main(){
     file << clothe.name << " " << clothe.price << std:: endl;
   }
   file.close();*/
-  std:: deque<Clothes> savedClothes;
-  Clothes temp;
-  std::ifstream file("clothes.txt");
-  while(file >> temp.name >> temp.price){
-    savedClothes.push_back(temp);
-  }
-  printClothes(savedClothes);
-
-  return 0;
-}
